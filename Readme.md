@@ -1,3 +1,3 @@
-## This program injects  shellcode using  QueueUserAPC()
+## A simple shellcode loader
 
 

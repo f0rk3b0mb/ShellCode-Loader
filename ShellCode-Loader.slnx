@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ShellCode-Loader.vcxproj" Id="1e23777d-f57e-431b-b76f-e569774a096a" />
+</Solution>
